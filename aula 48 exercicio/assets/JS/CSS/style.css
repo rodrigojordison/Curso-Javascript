@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+  background-color: #f1b559;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+form {
+  width: 100%;
+  height: auto; /* ou remova o height completamente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 2rem; /* opcional, só pra dar um respiro no topo */
+}
+
+label {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  width: 300px;
+  height: 40px;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 2px solid #180470;
+}
+
+button {
+  width: 150px;
+  height: 40px;
+  font-size: 1.2rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  background-color: #141310;
+  color: #f1b559;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #29292c;
+}
+
+
+output {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #180470;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
